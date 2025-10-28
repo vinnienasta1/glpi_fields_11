@@ -6,13 +6,14 @@ if (!defined('GLPI_ROOT')) {
 function plugin_version_customfields() {
    return [
       'name'           => 'Custom Fields',
-      'version'        => '1.3.0',
+      'version'        => '1.4.0',
       'author'         => 'Local',
       'license'        => 'MIT',
-      'homepage'       => 'about:blank',
+      'homepage'       => 'https://github.com/vinnienasta1/glpi_fields',
       'requirements'   => [
          'glpi' => [
-            'min' => '10.0.0'
+            'min' => '10.0.0',
+            'max' => '11.9.99'
          ]
       ]
    ];
